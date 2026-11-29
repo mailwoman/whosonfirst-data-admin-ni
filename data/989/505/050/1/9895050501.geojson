@@ -9,6 +9,19 @@
     "geom:bbox":"-84.04055,12.88013,-84.04055,12.88013",
     "geom:latitude":12.88013,
     "geom:longitude":-84.04055,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"9316",
+    "gn:asciiname":"El Torro Negro",
+    "gn:country_code":"NI",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3618711,
+    "gn:latitude":12.88013,
+    "gn:longitude":-84.04055,
+    "gn:modification_date":"2026-04-18",
+    "gn:name":"El Torro Negro",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693877 (La Cruz De Rio Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3618711: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3618711"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050501,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"El Torro Negro",
     "wof:parent_id":1108693877,
     "wof:placetype":"locality",

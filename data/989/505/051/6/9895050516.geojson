@@ -9,6 +9,19 @@
     "geom:bbox":"-84.91283,12.26376,-84.91283,12.26376",
     "geom:latitude":12.26376,
     "geom:longitude":-84.91283,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"6520",
+    "gn:asciiname":"El Areno Bulun",
+    "gn:country_code":"NI",
+    "gn:dem":279,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3619627,
+    "gn:latitude":12.26376,
+    "gn:longitude":-84.91283,
+    "gn:modification_date":"2026-04-18",
+    "gn:name":"El Areno Bul\u00fan",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693853 (San Pedro De Lovago), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3619627: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3619627"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050516,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"El Areno Bul\u00fan",
     "wof:parent_id":1108693853,
     "wof:placetype":"locality",

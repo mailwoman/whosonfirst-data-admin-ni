@@ -9,6 +9,19 @@
     "geom:bbox":"-86.37156,13.5903,-86.37156,13.5903",
     "geom:latitude":13.5903,
     "geom:longitude":-86.37156,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"0525",
+    "gn:asciiname":"Apamiguel",
+    "gn:country_code":"NI",
+    "gn:dem":673,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3620890,
+    "gn:latitude":13.5903,
+    "gn:longitude":-86.37156,
+    "gn:modification_date":"2026-03-24",
+    "gn:name":"Apamiguel",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693709 (Mosonte), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3620890: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3620890"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050530,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Apamiguel",
     "wof:parent_id":1108693709,
     "wof:placetype":"locality",

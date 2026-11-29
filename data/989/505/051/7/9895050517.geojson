@@ -9,6 +9,18 @@
     "geom:bbox":"-86.94252,12.85383,-86.94252,12.85383",
     "geom:latitude":12.85383,
     "geom:longitude":-86.94252,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"El Jicote",
+    "gn:country_code":"NI",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3619683,
+    "gn:latitude":12.85383,
+    "gn:longitude":-86.94252,
+    "gn:modification_date":"2026-03-22",
+    "gn:name":"El Jicote",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421193389 (Isla Mangles Altos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3619683: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3619683"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050517,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"El Jicote",
     "wof:parent_id":421193389,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-83.68545,14.6392,-83.68545,14.6392",
     "geom:latitude":14.6392,
     "geom:longitude":-83.68545,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"9110",
+    "gn:asciiname":"Yulnata",
+    "gn:country_code":"NI",
+    "gn:dem":32,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":3615636,
+    "gn:latitude":14.6392,
+    "gn:longitude":-83.68545,
+    "gn:modification_date":"2026-03-11",
+    "gn:name":"Yulnata",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693673 (Waspam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3615636: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3615636"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050470,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Yulnata",
     "wof:parent_id":1108693673,
     "wof:placetype":"locality",

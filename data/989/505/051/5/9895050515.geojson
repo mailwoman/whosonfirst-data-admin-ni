@@ -9,6 +9,18 @@
     "geom:bbox":"-84.07715,13.19756,-84.07715,13.19756",
     "geom:latitude":13.19756,
     "geom:longitude":-84.07715,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Vuelta El Naranjo",
+    "gn:country_code":"NI",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3619595,
+    "gn:latitude":13.19756,
+    "gn:longitude":-84.07715,
+    "gn:modification_date":"2026-03-26",
+    "gn:name":"Vuelta El Naranjo",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693869 (La Cruz De Rio Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3619595: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3619595"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050515,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Vuelta El Naranjo",
     "wof:parent_id":1108693869,
     "wof:placetype":"locality",

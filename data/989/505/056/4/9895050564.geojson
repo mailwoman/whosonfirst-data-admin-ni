@@ -9,6 +9,19 @@
     "geom:bbox":"-84.53169,11.21971,-84.53169,11.21971",
     "geom:latitude":11.21971,
     "geom:longitude":-84.53169,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"8520",
+    "gn:asciiname":"La Palmera",
+    "gn:country_code":"NI",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12037208,
+    "gn:latitude":11.21971,
+    "gn:longitude":-84.53169,
+    "gn:modification_date":"2026-04-27",
+    "gn:name":"La Palmera",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421204571 (San Carlos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12037208: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12037208"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050564,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"La Palmera",
     "wof:parent_id":421204571,
     "wof:placetype":"locality",

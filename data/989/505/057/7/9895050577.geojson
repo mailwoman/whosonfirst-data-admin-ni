@@ -9,6 +9,19 @@
     "geom:bbox":"-85.51694,11.20363,-85.51694,11.20363",
     "geom:latitude":11.20363,
     "geom:longitude":-85.51694,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"8050",
+    "gn:asciiname":"Las Mercedes",
+    "gn:country_code":"NI",
+    "gn:dem":35,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12501536,
+    "gn:latitude":11.20363,
+    "gn:longitude":-85.51694,
+    "gn:modification_date":"2026-03-24",
+    "gn:name":"Las Mercedes",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421172641 (Jinotega), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12501536: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12501536"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895050577,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Las Mercedes",
     "wof:parent_id":421172641,
     "wof:placetype":"locality",

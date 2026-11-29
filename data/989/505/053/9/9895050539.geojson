@@ -9,6 +9,19 @@
     "geom:bbox":"-86.18474,11.73328,-86.18474,11.73328",
     "geom:latitude":11.73328,
     "geom:longitude":-86.18474,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"7540",
+    "gn:asciiname":"El Gigante",
+    "gn:country_code":"NI",
+    "gn:dem":190,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":8308782,
+    "gn:latitude":11.73328,
+    "gn:longitude":-86.18474,
+    "gn:modification_date":"2026-06-27",
+    "gn:name":"El Gigante",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693797 (La Conquista), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8308782: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8308782"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050539,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"El Gigante",
     "wof:parent_id":1108693797,
     "wof:placetype":"locality",

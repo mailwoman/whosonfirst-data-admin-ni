@@ -9,6 +9,19 @@
     "geom:bbox":"-86.51943,13.49383,-86.51943,13.49383",
     "geom:latitude":13.49383,
     "geom:longitude":-86.51943,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"2030",
+    "gn:asciiname":"La Esperanza",
+    "gn:country_code":"NI",
+    "gn:dem":745,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12037187,
+    "gn:latitude":13.49383,
+    "gn:longitude":-86.51943,
+    "gn:modification_date":"2026-06-02",
+    "gn:name":"La Esperanza",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693727 (Yalaguina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12037187: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12037187"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050561,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"La Esperanza",
     "wof:parent_id":1108693727,
     "wof:placetype":"locality",
