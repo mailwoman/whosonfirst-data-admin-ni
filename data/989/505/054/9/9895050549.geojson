@@ -9,6 +9,19 @@
     "geom:bbox":"-86.24008,11.87184,-86.24008,11.87184",
     "geom:latitude":11.87184,
     "geom:longitude":-86.24008,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"7520",
+    "gn:asciiname":"La Palmera",
+    "gn:country_code":"NI",
+    "gn:dem":604,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11675832,
+    "gn:latitude":11.87184,
+    "gn:longitude":-86.24008,
+    "gn:modification_date":"2026-03-08",
+    "gn:name":"La Palmera",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693793 (Diriamba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11675832: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11675832"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050549,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"La Palmera",
     "wof:parent_id":1108693793,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"-85.94188,13.3573,-85.94188,13.3573",
     "geom:latitude":13.3573,
     "geom:longitude":-85.94188,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Pantasma",
+    "gn:country_code":"NI",
+    "gn:dem":423,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":13442541,
+    "gn:latitude":13.3573,
+    "gn:longitude":-85.94188,
+    "gn:modification_date":"2026-04-28",
+    "gn:name":"Pantasma",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693687 (Las Praderas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442541: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442541"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050586,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Pantasma",
     "wof:parent_id":1108693687,
     "wof:placetype":"locality",

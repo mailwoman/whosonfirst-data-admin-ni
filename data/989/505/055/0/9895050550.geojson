@@ -9,6 +9,18 @@
     "geom:bbox":"-86.86504,13.17952,-86.86504,13.17952",
     "geom:latitude":13.17952,
     "geom:longitude":-86.86504,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Llano El Jicaral",
+    "gn:country_code":"NI",
+    "gn:dem":312,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11675835,
+    "gn:latitude":13.17952,
+    "gn:longitude":-86.86504,
+    "gn:modification_date":"2026-04-05",
+    "gn:name":"Llano El Jicaral",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421185081 (Cinco Pinos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11675835: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11675835"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050550,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Llano El Jicaral",
     "wof:parent_id":421185081,
     "wof:placetype":"locality",

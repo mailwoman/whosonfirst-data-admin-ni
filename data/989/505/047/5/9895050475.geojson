@@ -9,6 +9,19 @@
     "geom:bbox":"-86.0045,13.1381,-86.0045,13.1381",
     "geom:latitude":13.1381,
     "geom:longitude":-86.0045,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1035",
+    "gn:asciiname":"Apanas",
+    "gn:country_code":"NI",
+    "gn:dem":975,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLS",
+    "gn:geonameid":3615900,
+    "gn:latitude":13.1381,
+    "gn:longitude":-86.0045,
+    "gn:modification_date":"2026-03-07",
+    "gn:name":"Apan\u00e1s",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693695 (Jinotega), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3615900: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3615900"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050475,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Apan\u00e1s",
     "wof:parent_id":1108693695,
     "wof:placetype":"locality",

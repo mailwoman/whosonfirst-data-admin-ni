@@ -9,6 +9,19 @@
     "geom:bbox":"-86.86134,12.51367,-86.86134,12.51367",
     "geom:latitude":12.51367,
     "geom:longitude":-86.86134,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"3530",
+    "gn:asciiname":"San Jose de Telica",
+    "gn:country_code":"NI",
+    "gn:dem":120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11675824,
+    "gn:latitude":12.51367,
+    "gn:longitude":-86.86134,
+    "gn:modification_date":"2026-03-22",
+    "gn:name":"San Jose de Telica",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421179703 (Telica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11675824: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11675824"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050544,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"San Jose de Telica",
     "wof:parent_id":421179703,
     "wof:placetype":"locality",

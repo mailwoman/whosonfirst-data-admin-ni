@@ -9,6 +9,20 @@
     "geom:bbox":"-86.07815,13.12178,-86.07815,13.12178",
     "geom:latitude":13.12178,
     "geom:longitude":-86.07815,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1020",
+    "gn:asciiname":"La Ermita de Saraguasca",
+    "gn:country_code":"NI",
+    "gn:dem":1056,
+    "gn:elevation":1080,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11791269,
+    "gn:latitude":13.12178,
+    "gn:longitude":-86.07815,
+    "gn:modification_date":"2026-03-22",
+    "gn:name":"La Ermita de Saraguasca",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693693 (San Rafael Del Norte), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11791269: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11791269"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +74,7 @@
         }
     ],
     "wof:id":9895050553,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"La Ermita de Saraguasca",
     "wof:parent_id":1108693693,
     "wof:placetype":"locality",

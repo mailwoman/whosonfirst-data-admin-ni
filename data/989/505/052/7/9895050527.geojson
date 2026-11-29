@@ -9,6 +9,19 @@
     "geom:bbox":"-85.22694,13.32085,-85.22694,13.32085",
     "geom:latitude":13.32085,
     "geom:longitude":-85.22694,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"9125",
+    "gn:asciiname":"Bilampi",
+    "gn:country_code":"NI",
+    "gn:dem":329,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":3620710,
+    "gn:latitude":13.32085,
+    "gn:longitude":-85.22694,
+    "gn:modification_date":"2026-03-20",
+    "gn:name":"Bilamp\u00ed",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693677 (Waslala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3620710: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3620710"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050527,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Bilamp\u00ed",
     "wof:parent_id":1108693677,
     "wof:placetype":"locality",

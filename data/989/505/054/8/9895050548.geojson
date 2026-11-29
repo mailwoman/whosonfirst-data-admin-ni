@@ -9,6 +9,19 @@
     "geom:bbox":"-86.41315,13.38569,-86.41315,13.38569",
     "geom:latitude":13.38569,
     "geom:longitude":-86.41315,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"2510",
+    "gn:asciiname":"Ducuale Grande",
+    "gn:country_code":"NI",
+    "gn:dem":556,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11675829,
+    "gn:latitude":13.38569,
+    "gn:longitude":-86.41315,
+    "gn:modification_date":"2026-06-05",
+    "gn:name":"Ducuale Grande",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421170061 (Condega), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11675829: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11675829"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050548,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Ducuale Grande",
     "wof:parent_id":421170061,
     "wof:placetype":"locality",

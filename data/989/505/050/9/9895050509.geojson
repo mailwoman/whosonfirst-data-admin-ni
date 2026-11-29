@@ -9,6 +9,19 @@
     "geom:bbox":"-85.70662,12.32806,-85.70662,12.32806",
     "geom:latitude":12.32806,
     "geom:longitude":-85.70662,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"5030",
+    "gn:asciiname":"Monte Fresco",
+    "gn:country_code":"NI",
+    "gn:dem":817,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3619162,
+    "gn:latitude":12.32806,
+    "gn:longitude":-85.70662,
+    "gn:modification_date":"2026-03-26",
+    "gn:name":"Monte Fresco",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693839 (San Lorenzo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3619162: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3619162"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050509,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Monte Fresco",
     "wof:parent_id":1108693839,
     "wof:placetype":"locality",

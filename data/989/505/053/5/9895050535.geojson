@@ -9,6 +9,18 @@
     "geom:bbox":"-85.29677,11.88514,-85.29677,11.88514",
     "geom:latitude":11.88514,
     "geom:longitude":-85.29677,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Los Gomez",
+    "gn:country_code":"NI",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8036029,
+    "gn:latitude":11.88514,
+    "gn:longitude":-85.29677,
+    "gn:modification_date":"2026-04-30",
+    "gn:name":"Los G\u00f3mez",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693859 (Acoyapa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8036029: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8036029"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050535,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Los G\u00f3mez",
     "wof:parent_id":1108693859,
     "wof:placetype":"locality",

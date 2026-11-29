@@ -9,6 +9,18 @@
     "geom:bbox":"-85.90412,13.12626,-85.90412,13.12626",
     "geom:latitude":13.12626,
     "geom:longitude":-85.90412,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Valle El Salto",
+    "gn:country_code":"NI",
+    "gn:dem":1226,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLS",
+    "gn:geonameid":3619389,
+    "gn:latitude":13.12626,
+    "gn:longitude":-85.90412,
+    "gn:modification_date":"2026-04-18",
+    "gn:name":"Valle El Salto",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693695 (Jinotega), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3619389: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3619389"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050513,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Valle El Salto",
     "wof:parent_id":1108693695,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-85.62471,13.26099,-85.62471,13.26099",
     "geom:latitude":13.26099,
     "geom:longitude":-85.62471,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"4005",
+    "gn:asciiname":"El Caracol",
+    "gn:country_code":"NI",
+    "gn:dem":688,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3616768,
+    "gn:latitude":13.26099,
+    "gn:longitude":-85.62471,
+    "gn:modification_date":"2026-03-22",
+    "gn:name":"El Caracol",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693817 (Rancho Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3616768: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3616768"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050484,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"El Caracol",
     "wof:parent_id":1108693817,
     "wof:placetype":"locality",

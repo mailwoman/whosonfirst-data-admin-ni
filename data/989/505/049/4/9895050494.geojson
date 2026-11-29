@@ -9,6 +9,19 @@
     "geom:bbox":"-86.5729,12.9293,-86.5729,12.9293",
     "geom:latitude":12.9293,
     "geom:longitude":-86.5729,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"3510",
+    "gn:asciiname":"Las Palmas",
+    "gn:country_code":"NI",
+    "gn:dem":174,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3618165,
+    "gn:latitude":12.9293,
+    "gn:longitude":-86.5729,
+    "gn:modification_date":"2026-06-27",
+    "gn:name":"Las Palmas",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421168431 (El Sauce), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3618165: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3618165"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050494,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Las Palmas",
     "wof:parent_id":421168431,
     "wof:placetype":"locality",

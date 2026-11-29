@@ -9,6 +9,19 @@
     "geom:bbox":"-86.07563,13.13529,-86.07563,13.13529",
     "geom:latitude":13.13529,
     "geom:longitude":-86.07563,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1035",
+    "gn:asciiname":"Saraguasca",
+    "gn:country_code":"NI",
+    "gn:dem":1177,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3615612,
+    "gn:latitude":13.13529,
+    "gn:longitude":-86.07563,
+    "gn:modification_date":"2026-03-24",
+    "gn:name":"Saraguasca",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693695 (Jinotega), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3615612: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3615612"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050468,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Saraguasca",
     "wof:parent_id":1108693695,
     "wof:placetype":"locality",

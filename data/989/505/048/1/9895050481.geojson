@@ -9,6 +9,18 @@
     "geom:bbox":"-86.27931,13.32719,-86.27931,13.32719",
     "geom:latitude":13.32719,
     "geom:longitude":-86.27931,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Santa Isabel",
+    "gn:country_code":"NI",
+    "gn:dem":897,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3616471,
+    "gn:latitude":13.32719,
+    "gn:longitude":-86.27931,
+    "gn:modification_date":"2026-03-25",
+    "gn:name":"Santa Isabel",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421170061 (Condega), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3616471: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3616471"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050481,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Santa Isabel",
     "wof:parent_id":421170061,
     "wof:placetype":"locality",

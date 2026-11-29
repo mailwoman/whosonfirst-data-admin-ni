@@ -9,6 +9,19 @@
     "geom:bbox":"-86.1512,11.5906,-86.1512,11.5906",
     "geom:latitude":11.5906,
     "geom:longitude":-86.1512,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"7535",
+    "gn:asciiname":"La Chota",
+    "gn:country_code":"NI",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8036103,
+    "gn:latitude":11.5906,
+    "gn:longitude":-86.1512,
+    "gn:modification_date":"2026-04-24",
+    "gn:name":"La Chota",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693803 (Diriamba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8036103: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8036103"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050538,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"La Chota",
     "wof:parent_id":1108693803,
     "wof:placetype":"locality",

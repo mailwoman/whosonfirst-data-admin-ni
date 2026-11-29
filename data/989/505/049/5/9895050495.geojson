@@ -9,6 +9,19 @@
     "geom:bbox":"-85.73565,11.1387,-85.73565,11.1387",
     "geom:latitude":11.1387,
     "geom:longitude":-85.73565,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"8045",
+    "gn:asciiname":"Montecristo",
+    "gn:country_code":"NI",
+    "gn:dem":73,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3618215,
+    "gn:latitude":11.1387,
+    "gn:longitude":-85.73565,
+    "gn:modification_date":"2026-03-26",
+    "gn:name":"Montecristo",
+    "gn:timezone":"America/Managua",
     "iso:country":"NI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421202297 (Tola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3618215: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3618215"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050495,
-    "wof:lastmodified":1795735085,
+    "wof:lastmodified":1795932994,
     "wof:name":"Montecristo",
     "wof:parent_id":421202297,
     "wof:placetype":"locality",
